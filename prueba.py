@@ -1,3 +1,4 @@
+## prueba.py
 import random
 
 def juego_adivinanza():
